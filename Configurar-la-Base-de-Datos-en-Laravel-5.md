@@ -17,13 +17,15 @@ Indícalo a continuación del host:
 
 Es probable que no hayas habilitado las extensiones PDO de la base de datos que estás usando en el fichero `php.ini`. Comprueba las siguientes líneas y descomenta la que corresponda:
 
-`;extension=php_pdo_firebird.dll    
+<pre>
+;extension=php_pdo_firebird.dll    
 ;extension=php_pdo_mssql.dll   
 extension=php_pdo_mysql.dll   
 ;extension=php_pdo_oci.dll   
 ;extension=php_pdo_odbc.dll   
 ;extension=php_pdo_pgsql.dll   
-;extension=php_pdo_sqlite.dll`
+;extension=php_pdo_sqlite.dll
+</pre>
 
 ### SQLSTATE[HY000] [2002]
 
