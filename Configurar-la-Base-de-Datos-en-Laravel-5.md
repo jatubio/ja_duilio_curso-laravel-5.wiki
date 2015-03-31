@@ -11,6 +11,9 @@ DB_PASSWORD=password`
 Indícalo a continuación del host:  
 `DB_HOST=localhost:3308`
 
+### Crear las tablas:
+Ejecutar el comando: `php artisan migrate` para que se ejecuten los scripts de la carpeta: `database\migrations`
+
 ## Errores (Troubleshooting)
 
 ### PDOException: could not find driver
