@@ -200,7 +200,8 @@ Como hemos visto, los comandos **install** y **update** de composer crean los fi
 
 Cuando añadimos referencias a nuevas clases en nuestro fichero `composer.json` en lugar de usar esos comandos, podemos usar el comando **dump-autoload** que vuelve a generar los ficheros 'autoload' sin tener que instalar o actualizar los paquetes ya instalados. Es decir, **dump-autoload** no descarga nada. Símplemente vuelve a generar el listado de todas las clases que necesitan ser incluídas en tu proyecto.
 
->Si usamos el parámetro `--optimize`, todas las clases referenciadas con el estándar `PSR-4` se incluirán en el fichero `vendor/composer/autoload_classmap.php` de modo que en tiempo de ejecución, php puede cargarlas directamente y no tiene que buscarlas en las carpetas optimizando mucho los tiempos de carga de la aplicación.
+>Si usamos el parámetro `--optimize`, todas las clases referenciadas con el estándar `PSR-4` se incluirán en el fichero `vendor/composer/autoload_classmap.php` de modo que en tiempo de ejecución, php puede cargarlas directamente y no tiene que buscarlas en las carpetas optimizando mucho los tiempos de carga de la aplicación.  
+>Puedes ver claramente la diferencia de tamaño si comparas el archivo `vendor/composer/autoload_classmap.php` generado por defecto y el generado con la opción `--optimize` ;)
 
 **El comando `dump-autoload` admite dos parámetros:**
 
