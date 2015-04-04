@@ -200,8 +200,7 @@ Como hemos visto, los comandos **install** y **update** de composer crean los fi
 
 Cuando añadimos referencias a nuevas clases en nuestro fichero `composer.json` en lugar de usar esos comandos, podemos usar el comando **dump-autoload** que vuelve a generar los ficheros 'autoload' sin tener que instalar o actualizar los paquetes ya instalados. Es decir, **dump-autoload** no descarga nada. Símplemente vuelve a generar el listado de todas las clases que necesitan ser incluídas en tu proyecto.
 
->Si usamos el parámetro `--optimize`, todas las clases referenciadas con el estándar `PSR-4` se incluirán en el fichero `vendor/composer/autoload_classmap.php` de modo que en tiempo de ejecución, php puede cargarlas directamente y no tiene que buscarlas en las carpetas optimizando mucho los tiempos de carga de la aplicación.  
->Puedes ver claramente la diferencia de tamaño si comparas el archivo `vendor/composer/autoload_classmap.php` generado por defecto y el generado con la opción `--optimize` ;)
+>Si usamos el parámetro `--optimize`, todas las clases referenciadas con el estándar `PSR-4` se incluirán en el fichero `vendor/composer/autoload_classmap.php` de modo que en tiempo de ejecución, php puede cargarlas directamente y no tiene que buscarlas en las carpetas optimizando mucho los tiempos de carga de la aplicación.
 
 **El comando `dump-autoload` admite dos parámetros:**
 
@@ -215,18 +214,19 @@ Si aparece este error al ejecutar tu aplicación Laravel, es posible que hayas c
 ##Fuentes:
 
 **Más información:**   
-[Curso de Laralvel 5 de Duilio: Qué es PSR-4 y uso de los namespaces](http://duilio.me/curso-de-laravel-5-que-es-psr-4-y-uso-de-los-namespaces)
+[Curso de Laralvel 5 de Duilio: Qué es PSR-4 y uso de los namespaces](http://duilio.me/curso-de-laravel-5-que-es-psr-4-y-uso-de-los-namespaces)  
 [Autoload en la documentación oficial de PHP](http://php.net/autoload)  
 [Estándar PSR-0](http://www.php-fig.org/psr/psr-0/es/)  
-[spl_autoload_register() en la documentación oficial de PHP](http://php.net/manual/es/function.spl-autoload-register.php)  
+[spl_autoload_register() en la documentación oficial de PHP](http://php.net/manual/es/function.spl-autoload-register.php)      
 	
 
 **Más información (En Inglés):**    
-[dump-autoload en la Documentación Oficial de Composer](https://getcomposer.org/doc/03-cli.md#dump-autoload)
-[autoload en la Documentación Oficial de Composer](https://getcomposer.org/doc/04-schema.md#autoload)
+[dump-autoload en la Documentación Oficial de Composer](https://getcomposer.org/doc/03-cli.md#dump-autoload)  
+[autoload en la Documentación Oficial de Composer](https://getcomposer.org/doc/04-schema.md#autoload)  
 [php-fig](http://www.php-fig.org)  
 [Estándar PSR-4](http://www.php-fig.org/psr/psr-4/)  
 [Ejemplos de implementación de PSR-4](http://www.php-fig.org/psr/psr-4/examples/)  
 [Stackoverflow: What exactly is the difference between PSR-0 and PSR-4?](http://stackoverflow.com/questions/24868586/what-exactly-is-the-difference-between-psr-0-and-psr-4)  
-[Battle of the Autoloaders: PSR-0 vs. PSR-4](http://www.sitepoint.com/battle-autoloaders-psr-0-vs-psr-4/)
+[Battle of the Autoloaders: PSR-0 vs. PSR-4](http://www.sitepoint.com/battle-autoloaders-psr-0-vs-psr-4/)  
 [PSR-4 Autoloading] (https://laracasts.com/lessons/psr-4-autoloading)   
+[Composer Command-line interface / Commands - Documentación Oficial](https://getcomposer.org/doc/03-cli.md)
