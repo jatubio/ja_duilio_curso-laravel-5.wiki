@@ -1,3 +1,5 @@
+Laravel_Autoload
+
 ##Autocarga de clases en Laravel (Autoload)
 Esta es una pequeña introducción al sistema de autocarga de clases de Laravel 5. (La mayoría de lo expuesto es aplicable también a Laravel 4)
 
@@ -207,9 +209,9 @@ Cuando añadimos referencias a nuevas clases en nuestro fichero `composer.json` 
 * **--optimize (-o):** Convierte las clases referenciadas en `PSR-0` y `PSR-4` a clases `classmap` para obtener un autoloader más rápido. Está recomendado especialmente para entornos de producción. Según el número de clases y tamaño de tu proyecto, puede tardar un poco más en ejecutarse y por eso no está activado por defecto.
 * **--no-dev:** No tiene en cuenta las clases referenciadas en la clave: **autoload-dev**.
 
-### [ReflectionException] Class UserTableSeeder does not exist
+### **Error:** [ReflectionException] Class UserTableSeeder does not exist
 
-Si aparece este error al ejecutar tu aplicación Laravel, es posible que hayas creado una nueva clase y no esté correctamente referenciada en el fichero `composer.json`y __Laravel__ no consigue cargarla.
+Si aparece este error al ejecutar tu aplicación Laravel, es posible que hayas creado una nueva clase y no esté correctamente referenciada en el fichero `composer.json` y __Laravel__ no consigue cargarla.
 
 ##Fuentes:
 
