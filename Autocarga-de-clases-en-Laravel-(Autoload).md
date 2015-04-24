@@ -214,7 +214,7 @@ Si aparece este error al ejecutar tu aplicación Laravel, es posible que hayas c
 ##Fuentes:
 
 **Más información:**   
-[Curso de Laralvel 5 de Duilio: Qué es PSR-4 y uso de los namespaces](http://duilio.me/curso-de-laravel-5-que-es-psr-4-y-uso-de-los-namespaces)  
+[Curso de Laravel 5 de Duilio: Qué es PSR-4 y uso de los namespaces](http://duilio.me/curso-de-laravel-5-que-es-psr-4-y-uso-de-los-namespaces)  
 [Autoload en la documentación oficial de PHP](http://php.net/autoload)  
 [Estándar PSR-0](http://www.php-fig.org/psr/psr-0/es/)  
 [spl_autoload_register() en la documentación oficial de PHP](http://php.net/manual/es/function.spl-autoload-register.php)      
